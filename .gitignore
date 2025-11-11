@@ -1,0 +1,5 @@
+data.csv
+*.pkl
+*.png
+__pycache__/
+*.pyc
